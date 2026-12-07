@@ -14,6 +14,8 @@ You need a Shuv account, the Shuv Android app on a connected phone, a Shuv key, 
 
 Details, including exactly what the plugin reads, sends and stores: [integrations/claude/plugins/shuv](integrations/claude/plugins/shuv/README.md).
 
+The version in the Claude plugin directory is [integrations/claude/directory/shuv](integrations/claude/directory/shuv/README.md): the same skill as instructions only, with no scripts or hooks, using the `shuv` command you install from the docs.
+
 ## Codex
 
 See [integrations/codex](integrations/codex/README.md).

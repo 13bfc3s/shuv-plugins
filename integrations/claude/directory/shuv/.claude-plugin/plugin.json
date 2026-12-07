@@ -1,0 +1,11 @@
+{
+  "name": "shuv",
+  "version": "0.5.0",
+  "description": "Ask yourself questions on your phone from Claude Code, and get pinged when work finishes. End-to-end encrypted, through the shuv command.",
+  "author": { "name": "13bfc3s", "url": "https://github.com/13bfc3s" },
+  "homepage": "https://shuv.cloud/docs#agents",
+  "repository": "https://github.com/13bfc3s/shuv-plugins",
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png",
+  "keywords": ["shuv", "notifications", "phone", "human-in-the-loop", "approvals", "e2ee"]
+}
