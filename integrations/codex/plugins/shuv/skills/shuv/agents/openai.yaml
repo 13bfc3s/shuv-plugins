@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shuv"
+  short_description: "Send phone notifications and receive human replies"
+  default_prompt: "Use $shuv to notify my phone when this task finishes."

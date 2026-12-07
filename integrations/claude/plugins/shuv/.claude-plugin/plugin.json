@@ -1,0 +1,25 @@
+{
+  "name": "shuv",
+  "version": "0.4.3",
+  "description": "Send end-to-end encrypted Shuvs to your phone from Claude Code: say when work finishes, ask a question and bring your reply back.",
+  "author": {
+    "name": "13bfc3s",
+    "url": "https://github.com/13bfc3s"
+  },
+  "homepage": "https://shuv.cloud/docs",
+  "repository": "https://github.com/13bfc3s/shuv-plugins",
+  "keywords": [
+    "shuv",
+    "notifications",
+    "pager",
+    "phone",
+    "human-in-the-loop",
+    "e2ee"
+  ],
+  "license": "MIT",
+  "network": {
+    "hosts": [
+      "api.shuv.cloud"
+    ]
+  }
+}

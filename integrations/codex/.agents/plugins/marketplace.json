@@ -1,0 +1,12 @@
+{
+  "name": "shuv",
+  "interface": { "displayName": "Shuv" },
+  "plugins": [
+    {
+      "name": "shuv",
+      "source": { "source": "local", "path": "./plugins/shuv" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_USE" },
+      "category": "Productivity"
+    }
+  ]
+}

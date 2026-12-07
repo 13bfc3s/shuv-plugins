@@ -1,0 +1,12 @@
+{
+  "description": "Optional phone notifications when Claude finishes a long turn or needs approval. Off until you run /shuv:hooks on.",
+  "hooks": {
+    "Stop": [
+      { "hooks": [{ "type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/notify-hook.py\" stop", "timeout": 40 }] }
+    ],
+    "Notification": [
+      { "matcher": "permission_prompt",
+        "hooks": [{ "type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/notify-hook.py\" permission", "timeout": 40 }] }
+    ]
+  }
+}

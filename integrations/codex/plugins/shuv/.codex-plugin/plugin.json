@@ -1,0 +1,47 @@
+{
+  "name": "shuv",
+  "version": "0.4.3",
+  "requires_local_executor": true,
+  "license": "MIT",
+  "description": "Send Shuv notifications to your phone and bring replies back to Codex.",
+  "author": {
+    "name": "13bfc3s",
+    "url": "https://github.com/13bfc3s"
+  },
+  "homepage": "https://github.com/13bfc3s/shuv-plugins/tree/main/integrations/codex",
+  "repository": "https://github.com/13bfc3s/shuv-plugins",
+  "keywords": [
+    "shuv",
+    "notifications",
+    "pager",
+    "two-way",
+    "human-in-the-loop"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Shuv",
+    "shortDescription": "Why push when you can Shuv?",
+    "longDescription": "Send a Shuv to your phone when work finishes or a decision needs your attention, then bring your reply back into the task. Runs locally in supported desktop environments. Requires Python 3.10 or newer, an active Shuv account, a connected Android phone and a dedicated Shuv Key. Configure the key privately in your terminal; never paste it into chat. Shuv account access may require a beta invitation. New accepted notifications consume credits; polling consumes request quota. Messages are end-to-end encrypted by default (X25519 + AES-256-GCM) so Shuv and its push provider relay only ciphertext. This plugin does not send automatic background notifications.",
+    "developerName": "13bfc3s",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/13bfc3s/shuv-plugins",
+    "privacyPolicyURL": "https://shuv.cloud/privacy",
+    "defaultPrompt": [
+      "Use Shuv to tell me when this task finishes.",
+      "Use Shuv to ask me a question and wait for my reply."
+    ],
+    "brandColor": "#5B476F",
+    "brandColorDark": "#B9FF66",
+    "composerIcon": "./assets/shuv-pager.svg",
+    "logo": "./assets/shuv-pager.svg"
+  },
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/shuv/SKILL.md"
+    }
+  }
+}

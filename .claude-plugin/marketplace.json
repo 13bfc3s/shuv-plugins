@@ -1,0 +1,14 @@
+{
+  "name": "shuv",
+  "owner": { "name": "13bfc3s", "url": "https://github.com/13bfc3s" },
+  "metadata": { "description": "Shuv: two-way, end-to-end encrypted phone notifications for coding agents." },
+  "plugins": [
+    {
+      "name": "shuv",
+      "source": "./integrations/claude/plugins/shuv",
+      "description": "Send end-to-end encrypted Shuvs to your phone from Claude Code and bring your replies back.",
+      "version": "0.4.3",
+      "category": "productivity"
+    }
+  ]
+}
